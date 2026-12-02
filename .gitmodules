@@ -1,0 +1,3 @@
+[submodule "skills/GordenPPTSkill"]
+	path = skills/GordenPPTSkill
+	url = https://github.com/GordenSun/GordenPPTSkill.git
